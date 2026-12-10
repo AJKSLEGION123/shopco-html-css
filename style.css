@@ -456,7 +456,6 @@ fieldset {
   max-height: calc(100vh - var(--header-h) - 32px);
   padding: 20px 24px;
   overflow-y: auto;
-  overscroll-behavior: contain;
   background-color: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -1862,6 +1861,10 @@ a.pagination__page:hover,
 }
 
 @media (max-width: 1023px) {
+  .product-grid .product-card:nth-child(9) {
+    display: none;
+  }
+
   .search {
     display: none;
   }
@@ -1966,6 +1969,10 @@ a.pagination__page:hover,
 }
 
 @media (max-width: 767px) {
+  .product-grid .product-card:nth-child(n + 7) {
+    display: none;
+  }
+
   :root {
     --promo-h: 34px;
     --nav-h: 56px;
