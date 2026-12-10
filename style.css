@@ -622,10 +622,11 @@ fieldset {
   left: 79%;
 }
 
-.swatches {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px 15px;
+.filters .swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 37px);
+  justify-content: space-between;
+  gap: 16px 8px;
 }
 
 .swatch {
@@ -798,7 +799,6 @@ fieldset {
 }
 
 .sort__select {
-  field-sizing: content;
   appearance: none;
   padding: 0 22px 0 0;
   border: 0;
@@ -1011,6 +1011,7 @@ fieldset {
 }
 
 .pagination__btn img {
+  flex-shrink: 0;
   width: 20px;
   height: 20px;
 }
@@ -1896,6 +1897,23 @@ a.pagination__page:hover,
     gap: 32px 16px;
   }
 
+  .pagination__btn {
+    padding: 6px 10px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .pagination__btn img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .pagination__page {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
   .product-card__title {
     font-size: 18px;
     line-height: 24px;
@@ -2180,24 +2198,21 @@ a.pagination__page:hover,
   }
 
   .pagination {
+    gap: 6px;
     margin-top: 28px;
   }
 
   .pagination__btn {
-    padding: 6px 10px;
-    font-size: 12px;
-    gap: 6px;
+    padding: 6px 8px;
+    gap: 4px;
   }
 
-  .pagination__btn img {
-    width: 16px;
-    height: 16px;
+  .pagination__pages {
+    gap: 0;
   }
 
   .pagination__page {
-    width: 32px;
-    height: 32px;
-    font-size: 12px;
+    width: 30px;
   }
 
   .pagination__page--wide {
@@ -2287,8 +2302,13 @@ a.pagination__page:hover,
   .to-top {
     right: 16px;
     bottom: 16px;
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .to-top img {
+    width: 20px;
+    height: 20px;
   }
 
   .product {
